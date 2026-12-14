@@ -1,0 +1,9 @@
+node_modules
+dist
+.vite
+qa
+scripts/open-lan.ps1
+.env
+.env.*
+*.log
+Thumbs.db

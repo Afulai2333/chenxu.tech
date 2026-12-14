@@ -1,0 +1,813 @@
+/* Larger type scale for comfortable reading */
+.brand-type strong {
+    font-size: 18px;
+}
+
+.brand-type small {
+    font-size: 9px;
+}
+
+.nav-link {
+    font-size: 15px;
+}
+
+.system-state,
+.sound-toggle {
+    font-size: 10.5px;
+}
+
+.button {
+    font-size: 16px;
+}
+
+.button-small {
+    font-size: 15px;
+}
+
+.section-label {
+    font-size: 13px;
+}
+
+.section-number {
+    font-size: 11px;
+}
+
+.eyebrow {
+    font-size: 13px;
+}
+
+.text-link {
+    font-size: 15px;
+}
+
+.text-link small {
+    font-size: 11px;
+}
+
+.order-rail {
+    font-size: 10px;
+}
+
+.disclaimer-ref {
+    font-size: 10.5px;
+}
+
+.disclaimer-kicker {
+    font-size: 12px;
+}
+
+.disclaimer-lead {
+    max-width: 690px;
+    font-size: 16px;
+}
+
+.disclaimer-points span {
+    font-size: 11px;
+}
+
+.disclaimer-points p {
+    font-size: 14.5px;
+    line-height: 1.75;
+}
+
+.disclaimer-note {
+    max-width: 390px;
+    font-size: 10px;
+}
+
+.hero-topline {
+    font-size: 10.5px;
+}
+
+.hero-description {
+    max-width: 620px;
+    font-size: 16px;
+    line-height: 1.85;
+}
+
+.metric-label {
+    font-size: 10.5px;
+}
+
+.scroll-cue {
+    font-size: 11px;
+}
+
+.hero-footnote {
+    font-size: 12px;
+}
+
+.visual-index,
+.visual-status {
+    font-size: 10px;
+}
+
+.mini-label {
+    font-size: 10px;
+}
+
+.live-row {
+    font-size: 11px;
+}
+
+.live-value {
+    font-size: 13px;
+}
+
+.core-caption span {
+    font-size: 10px;
+}
+
+.core-caption small {
+    font-size: 11px;
+}
+
+.client-strip-label p {
+    font-size: 13px;
+    line-height: 1.65;
+}
+
+.client-logo {
+    font-size: 20px;
+}
+
+.manifesto-index {
+    font-size: 10.5px;
+}
+
+.manifesto-body p {
+    max-width: 500px;
+    font-size: 16px;
+    line-height: 1.9;
+}
+
+.stat-index {
+    font-size: 10.5px;
+}
+
+.stat-block p {
+    font-size: 13px;
+    line-height: 1.65;
+}
+
+.heading-aside {
+    max-width: 430px;
+}
+
+.heading-aside p {
+    font-size: 15px;
+    line-height: 1.85;
+}
+
+.card-topline {
+    font-size: 10.5px;
+}
+
+.card-copy p {
+    max-width: 500px;
+    font-size: 14.5px;
+    line-height: 1.8;
+}
+
+.dashboard-title,
+.dashboard-top-meta {
+    font-size: 11px;
+}
+
+.dash-label {
+    font-size: 10.5px;
+}
+
+.dash-panel strong span {
+    font-size: 9.5px;
+}
+
+.queue-item strong {
+    font-size: 13px;
+}
+
+.queue-item small {
+    font-size: 9px;
+}
+
+.queue-state {
+    font-size: 8.5px;
+}
+
+.dash-side-foot {
+    font-size: 9.5px;
+}
+
+.dashboard-footer {
+    font-size: 9.5px;
+}
+
+.quote-small-label {
+    font-size: 11px;
+}
+
+.quote-person strong {
+    font-size: 14px;
+}
+
+.quote-person span {
+    font-size: 12px;
+}
+
+.quote-card-stat p {
+    font-size: 13px;
+}
+
+.proof-head p {
+    max-width: 390px;
+    font-size: 15px;
+    line-height: 1.85;
+}
+
+.cert-row {
+    font-size: 11px;
+}
+
+.principles-sticky > p {
+    max-width: 430px;
+    font-size: 15px;
+}
+
+.principle-index {
+    font-size: 10.5px;
+}
+
+.principle p {
+    max-width: 500px;
+    font-size: 14.5px;
+    line-height: 1.8;
+}
+
+.principles-foot {
+    font-size: 10px;
+}
+
+.timeline-tag {
+    font-size: 11px;
+}
+
+.timeline-content p {
+    font-size: 13.5px;
+    line-height: 1.8;
+}
+
+.team-photo-index {
+    font-size: 10px;
+}
+
+.team-meta span {
+    font-size: 12.5px;
+}
+
+.team-card > p {
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.careers-label {
+    font-size: 11px;
+}
+
+.careers-band p {
+    font-size: 14px;
+}
+
+.contact-copy > p {
+    max-width: 540px;
+    font-size: 15.5px;
+    line-height: 1.85;
+}
+
+.contact-meta span {
+    font-size: 10.5px;
+}
+
+.contact-meta a,
+.contact-meta p {
+    font-size: 15px;
+}
+
+.form-head {
+    font-size: 16px;
+}
+
+.form-head small {
+    font-size: 10px;
+}
+
+.field > span {
+    font-size: 11px;
+}
+
+.field input,
+.field select,
+.field textarea {
+    font-size: 16px;
+}
+
+.form-privacy {
+    font-size: 10.5px;
+}
+
+.form-response small {
+    font-size: 12px;
+}
+
+.footer-col-title {
+    font-size: 11px;
+}
+
+.footer-cols a,
+.footer-cols > div > span {
+    font-size: 13px;
+}
+
+.footer-bottom {
+    font-size: 10px;
+}
+
+.footer-links,
+.footer-disclaimer-link {
+    font-size: 10px;
+}
+
+.footer-status {
+    font-size: 9px;
+}
+
+.photo-credits {
+    font-size: 10.5px;
+}
+
+.showreel-close {
+    font-size: 11px;
+}
+
+.reel-copy span {
+    font-size: 11px;
+}
+
+.reel-copy small {
+    font-size: 11px;
+}
+
+.descent-label,
+.echo-top,
+.echo-footer {
+    font-size: 11px;
+}
+
+.alert-line {
+    font-size: 13px;
+}
+
+.intrusion-sub {
+    font-size: 15px;
+}
+
+.panel-head {
+    font-size: 11px;
+}
+
+.visitor-cell span {
+    font-size: 10px;
+}
+
+.panel-signature {
+    font-size: 10.5px;
+}
+
+.intrusion-whisper {
+    font-size: 11px;
+}
+
+.echo-kicker {
+    font-size: 12px;
+}
+
+.echo-metrics span {
+    font-size: 10px;
+}
+
+.manual-meta,
+.manual-foot {
+    font-size: 11px;
+}
+
+.manual-title > span {
+    font-size: 10px;
+}
+
+.manual-rule > span {
+    font-size: 12px;
+}
+
+.breach-kicker {
+    font-size: 12px;
+}
+
+.breach-band {
+    font-size: 11px;
+}
+
+.breach-count span,
+.breach-note {
+    font-size: 11px;
+}
+
+.finale-topline {
+    font-size: 11px;
+}
+
+.finale-index {
+    font-size: 11px;
+}
+
+.finale-chapter p {
+    font-size: 15.5px;
+    line-height: 1.7;
+}
+
+.finale-hint {
+    font-size: 10px;
+}
+
+.done-label {
+    font-size: 11px;
+}
+
+.finale-done small {
+    font-size: 14px;
+}
+
+.jumpscare p {
+    font-size: 13px;
+}
+
+@media (max-width: 680px) {
+    .brand-type strong {
+        font-size: 17px;
+    }
+
+    .hero-description {
+        font-size: 15px;
+        line-height: 1.85;
+    }
+
+    .eyebrow {
+        font-size: 11.5px;
+    }
+
+    .manifesto-body p {
+        max-width: none;
+        font-size: 15px;
+    }
+
+    .heading-aside p {
+        max-width: none;
+        font-size: 14.5px;
+    }
+
+    .card-copy p {
+        max-width: none;
+        font-size: 13.5px;
+    }
+
+    .stat-block p {
+        font-size: 11.5px;
+    }
+
+    .contact-copy > p {
+        max-width: none;
+        font-size: 14.5px;
+    }
+
+    .form-privacy {
+        font-size: 9.5px;
+    }
+
+    .team-meta span {
+        font-size: 10.5px;
+    }
+
+    .timeline-content p {
+        font-size: 12.5px;
+    }
+
+    .finale-chapter p {
+        font-size: 14px;
+    }
+
+    .finale-index {
+        font-size: 10px;
+    }
+
+    .intrusion-sub {
+        font-size: 14px;
+    }
+
+    .visitor-cell span {
+        font-size: 9px;
+    }
+}
+
+/* Final readable type pass */
+.nav-link {
+    font-size: 16px;
+}
+
+.system-state,
+.sound-toggle {
+    font-size: 12px;
+}
+
+.section-label {
+    font-size: 14px;
+}
+
+.eyebrow {
+    font-size: 14px;
+}
+
+.hero-topline {
+    font-size: 11.5px;
+}
+
+.hero-description {
+    font-size: 18px;
+}
+
+.metric-label {
+    font-size: 12px;
+}
+
+.scroll-cue {
+    font-size: 12px;
+}
+
+.hero-footnote {
+    font-size: 13px;
+}
+
+.disclaimer-lead {
+    font-size: 17px;
+}
+
+.disclaimer-points p {
+    font-size: 16px;
+}
+
+.disclaimer-note {
+    font-size: 11px;
+}
+
+.client-strip-label p {
+    font-size: 14px;
+}
+
+.client-logo {
+    font-size: 21px;
+}
+
+.manifesto-body p {
+    font-size: 18px;
+}
+
+.stat-block p {
+    font-size: 14px;
+}
+
+.heading-aside p {
+    font-size: 16px;
+}
+
+.card-copy p {
+    font-size: 16px;
+}
+
+.dashboard-title,
+.dashboard-top-meta {
+    font-size: 12px;
+}
+
+.dash-label {
+    font-size: 11.5px;
+}
+
+.queue-item strong {
+    font-size: 14px;
+}
+
+.queue-item small {
+    font-size: 10px;
+}
+
+.queue-state {
+    font-size: 9px;
+}
+
+.dash-side-foot,
+.dashboard-footer {
+    font-size: 10.5px;
+}
+
+.quote-small-label {
+    font-size: 12px;
+}
+
+.quote-person strong {
+    font-size: 15px;
+}
+
+.quote-person span {
+    font-size: 13px;
+}
+
+.proof-head p {
+    font-size: 16px;
+}
+
+.cert-row {
+    font-size: 12px;
+}
+
+.principles-sticky > p {
+    font-size: 16px;
+}
+
+.principle p {
+    font-size: 16px;
+}
+
+.timeline-content p {
+    font-size: 15px;
+}
+
+.team-meta span {
+    font-size: 13px;
+}
+
+.team-card > p {
+    font-size: 15px;
+}
+
+.careers-band p {
+    font-size: 15px;
+}
+
+.contact-copy > p {
+    font-size: 17px;
+}
+
+.contact-meta a,
+.contact-meta p {
+    font-size: 16px;
+}
+
+.field > span {
+    font-size: 12px;
+}
+
+.field input,
+.field select,
+.field textarea {
+    font-size: 17px;
+}
+
+.form-privacy {
+    font-size: 11px;
+}
+
+.footer-col-title {
+    font-size: 12px;
+}
+
+.footer-cols a,
+.footer-cols > div > span {
+    font-size: 14px;
+}
+
+.footer-bottom {
+    font-size: 11px;
+}
+
+.footer-links,
+.footer-disclaimer-link {
+    font-size: 11px;
+}
+
+.footer-status {
+    font-size: 10px;
+}
+
+.photo-credits {
+    font-size: 11px;
+}
+
+.descent-label,
+.echo-top,
+.echo-footer {
+    font-size: 12px;
+}
+
+.intrusion-sub {
+    font-size: 16px;
+}
+
+.panel-head,
+.panel-signature {
+    font-size: 12px;
+}
+
+.visitor-cell span {
+    font-size: 11px;
+}
+
+.intrusion-whisper {
+    font-size: 12px;
+}
+
+.manual-meta,
+.manual-foot {
+    font-size: 12px;
+}
+
+.manual-rule > span {
+    font-size: 13px;
+}
+
+.finale-topline,
+.finale-index {
+    font-size: 12px;
+}
+
+.finale-chapter p {
+    font-size: 17px;
+}
+
+.finale-hint {
+    font-size: 11px;
+}
+
+.finale-done small {
+    font-size: 15px;
+}
+
+@media (max-width: 680px) {
+    .hero-description {
+        font-size: 16.5px;
+    }
+
+    .eyebrow {
+        font-size: 12.5px;
+    }
+
+    .manifesto-body p {
+        font-size: 16.5px;
+    }
+
+    .heading-aside p {
+        font-size: 16px;
+    }
+
+    .card-copy p {
+        font-size: 15px;
+    }
+
+    .stat-block p {
+        font-size: 12.5px;
+    }
+
+    .contact-copy > p {
+        font-size: 16px;
+    }
+
+    .form-privacy {
+        font-size: 10.5px;
+    }
+
+    .team-meta span {
+        font-size: 11.5px;
+    }
+
+    .timeline-content p {
+        font-size: 14px;
+    }
+
+    .finale-chapter p {
+        font-size: 15.5px;
+    }
+
+    .finale-index {
+        font-size: 11px;
+    }
+
+    .intrusion-sub {
+        font-size: 15px;
+    }
+}

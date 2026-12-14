@@ -1,0 +1,1317 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="theme-color" content="#f4f1ea">
+    <meta name="description" content="辰序科技，为成长型企业提供流程自动化、数据协同与智能决策基础设施。">
+    <title>辰序科技CHENXU——让复杂，重新有序。</title>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&amp;family=DM+Mono:wght@400;500&amp;family=Manrope:wght@200..800&amp;family=Noto+Sans+SC:wght@100..900&amp;family=Noto+Serif+SC:wght@200..900&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/src/style.css">
+    <script>
+        (function () {
+            var accepted = false;
+            try {
+                accepted = localStorage.getItem("chenxu-content-notice-v1") === "accepted";
+            } catch (error) {
+                accepted = false;
+            }
+            if (!accepted) {
+                document.documentElement.classList.add("notice-open");
+            }
+        })();
+    </script>
+</head>
+<body>
+    <a class="skip-link" href="#main">跳至主要内容</a>
+
+    <div class="disclaimer" data-disclaimer role="dialog" aria-modal="true" aria-labelledby="disclaimer-title">
+        <div class="disclaimer-backdrop"></div>
+        <div class="disclaimer-card">
+            <header class="disclaimer-head">
+                <span class="disclaimer-brand">
+                    <span class="disclaimer-brand-mark" aria-hidden="true">
+                        <svg viewBox="0 0 38 38" fill="none">
+                            <path d="M8 7h13.5C28.2 7 33 11.8 33 18.5S28.2 30 21.5 30H8V7Z" stroke="currentColor" stroke-width="3.4"/>
+                            <path d="M14.5 13v11h7a5.5 5.5 0 0 0 0-11h-7Z" fill="currentColor"/>
+                        </svg>
+                    </span>
+                    辰序科技
+                </span>
+                <span class="disclaimer-ref">CONTENT NOTICE / 000</span>
+            </header>
+            <div class="disclaimer-content">
+                <p class="disclaimer-kicker"><i></i>进入前请阅读</p>
+                <h2 id="disclaimer-title">这是一件<br>虚构的<span>恐怖</span>作品。</h2>
+                <p class="disclaimer-lead">辰序科技并非真实存在的公司。页面中的人物、业务、数据、客户与事件均为虚构。</p>
+                <div class="disclaimer-points">
+                    <div>
+                        <span>内容</span>
+                        <p>包含恐怖、惊悚、闪烁画面、突变画面与心理压迫元素。</p>
+                    </div>
+                    <div>
+                        <span>声音</span>
+                        <p>环境音与终局惊吓音效默认关闭。开关设置会保留在本机。</p>
+                        <button class="disclaimer-sound-switch" type="button" data-sound-toggle aria-pressed="false" aria-label="开启声音">
+                            <span class="sound-switch-track" aria-hidden="true"><i></i></span>
+                            <span data-sound-label>声音：关</span>
+                        </button>
+                    </div>
+                    <div>
+                        <span>边界</span>
+                        <p>页面不会访问摄像头、麦克风或你的真实位置。所有“观察”均为虚构演出。</p>
+                    </div>
+                </div>
+                <div class="disclaimer-foot">
+                    <button class="button button-primary disclaimer-accept" type="button" data-disclaimer-accept>
+                        <span>我已知晓，继续进入</span>
+                        <svg viewBox="0 0 18 18" fill="none" aria-hidden="true">
+                            <path d="M3 9h11M9.5 4.5 14 9l-4.5 4.5" stroke="currentColor" stroke-width="1.5"/>
+                        </svg>
+                    </button>
+                    <span class="disclaimer-note">建议16岁以上用户浏览。如对闪烁或恐怖内容敏感，请勿进入。</span>
+                </div>
+            </div>
+            <span class="disclaimer-number" aria-hidden="true">047</span>
+        </div>
+    </div>
+
+    <div class="grain" aria-hidden="true"></div>
+    <div class="vignette" aria-hidden="true"></div>
+    <div class="scanlines" aria-hidden="true"></div>
+    <div class="page-wash" aria-hidden="true"></div>
+
+    <div class="cursor" aria-hidden="true">
+        <div class="cursor-dot"></div>
+        <div class="cursor-ring">
+            <span class="cursor-label">CX</span>
+        </div>
+    </div>
+
+    <div class="order-rail" aria-hidden="true">
+        <span class="order-rail-label">秩序值</span>
+        <div class="order-rail-track">
+            <span class="order-rail-fill"></span>
+        </div>
+        <span class="order-rail-value" data-order-value>100.00%</span>
+    </div>
+
+    <header class="site-header" data-header>
+        <div class="header-inner">
+            <a class="brand" href="/works" aria-label="返回作品列表">
+                <span class="brand-mark" aria-hidden="true">
+                    <svg viewBox="0 0 38 38" fill="none">
+                        <path d="M8 7h13.5C28.2 7 33 11.8 33 18.5S28.2 30 21.5 30H8V7Z" stroke="currentColor" stroke-width="3.4"/>
+                        <path d="M14.5 13v11h7a5.5 5.5 0 0 0 0-11h-7Z" fill="currentColor"/>
+                    </svg>
+                </span>
+                <span class="brand-type">
+                    <strong>辰序科技</strong>
+                    <small>CHENXU</small>
+                </span>
+            </a>
+
+            <nav class="desktop-nav" aria-label="主要导航">
+                <a class="nav-link" href="#products" data-nav-label>产品能力</a>
+                <a class="nav-link" href="#platform" data-nav-label>解决方案</a>
+                <a class="nav-link" href="#proof" data-nav-label>客户案例</a>
+                <a class="nav-link" href="#about" data-nav-label>关于辰序</a>
+            </nav>
+
+            <div class="header-actions">
+                <div class="system-state" aria-label="系统状态">
+                    <span class="state-dot"></span>
+                    <span data-system-state>所有系统正常</span>
+                </div>
+                <button class="sound-toggle" type="button" data-sound-toggle aria-pressed="false" aria-label="开启声音">
+                    <span class="sound-icon" aria-hidden="true">
+                        <i></i><i></i><i></i><i></i>
+                    </span>
+                    <span data-sound-label>声音：关</span>
+                </button>
+                <a class="button button-small header-cta" href="#contact">
+                    <span>预约演示</span>
+                    <svg viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                        <path d="M3 8h9M8.5 3.5 13 8l-4.5 4.5" stroke="currentColor" stroke-width="1.5"/>
+                    </svg>
+                </a>
+                <button class="menu-toggle" type="button" aria-label="打开菜单" aria-expanded="false" data-menu-toggle>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+        <div class="header-progress" aria-hidden="true">
+            <span data-page-progress></span>
+        </div>
+    </header>
+
+    <div class="mobile-nav" data-mobile-nav aria-hidden="true">
+        <nav aria-label="移动端导航">
+            <a href="#products">产品能力</a>
+            <a href="#platform">解决方案</a>
+            <a href="#proof">客户案例</a>
+            <a href="#about">关于辰序</a>
+            <a href="#contact">预约演示</a>
+        </nav>
+        <p>让复杂，重新有序。</p>
+    </div>
+
+    <main id="main">
+        <section class="hero" id="home" data-stage="0">
+            <div class="hero-grid-lines" aria-hidden="true"></div>
+            <div class="hero-watermark" aria-hidden="true">ORDER</div>
+            <div class="hero-topline">
+                <span>企业智能协同平台</span>
+                <span>SHANGHAI / 31.2304°N</span>
+                <span class="hero-topline-right">SSR—047</span>
+            </div>
+
+            <div class="hero-main">
+                <div class="hero-copy">
+                    <p class="eyebrow" data-intro>
+                        <span class="eyebrow-rule"></span>
+                        为复杂组织，建立内在秩序
+                    </p>
+                    <h1 class="hero-title">
+                        <span class="title-line" data-intro-line><span>让复杂，</span></span>
+                        <span class="title-line title-line-accent" data-intro-line><span>重新<span class="accent-word">有序。</span></span></span>
+                    </h1>
+                    <div class="hero-intro">
+                        <p class="hero-description" data-intro>
+                            辰序科技为成长型企业提供流程自动化、数据协同与智能决策基础设施。<br>
+                            把散落的系统，接回同一条时间线。
+                        </p>
+                        <div class="hero-actions" data-intro>
+                            <a class="button button-primary" href="#products">
+                                <span>了解辰序</span>
+                                <svg viewBox="0 0 18 18" fill="none" aria-hidden="true">
+                                    <path d="M3 9h11M9.5 4.5 14 9l-4.5 4.5" stroke="currentColor" stroke-width="1.5"/>
+                                </svg>
+                            </a>
+                            <button class="text-link" type="button" data-showreel>
+                                <span class="play-mark" aria-hidden="true">
+                                    <svg viewBox="0 0 14 14" fill="none">
+                                        <path d="M4.5 3.2v7.6L10.8 7 4.5 3.2Z" fill="currentColor"/>
+                                    </svg>
+                                </span>
+                                <span>观看品牌影片</span>
+                                <small>01:47</small>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hero-visual" aria-hidden="true">
+                    <div class="hero-visual-frame">
+                        <div class="frame-corner frame-corner-tl"></div>
+                        <div class="frame-corner frame-corner-tr"></div>
+                        <div class="frame-corner frame-corner-bl"></div>
+                        <div class="frame-corner frame-corner-br"></div>
+                        <span class="visual-index">01 / CORE</span>
+                        <span class="visual-status"><i></i>实时演算中</span>
+                        <canvas id="heroCanvas"></canvas>
+                        <div class="core-caption">
+                            <span>辰序协同内核</span>
+                            <strong>12,480</strong>
+                            <small>今日流程调用</small>
+                        </div>
+                    </div>
+                    <div class="floating-card floating-card-a">
+                        <span class="mini-label">流程完成率</span>
+                        <strong class="mini-value">98.7<span>%</span></strong>
+                        <div class="mini-sparkline">
+                            <svg viewBox="0 0 120 32" preserveAspectRatio="none">
+                                <path d="M0 27C10 27 14 18 24 19s13 7 23 5 12-13 22-12 14 8 23 5 15-12 28-14" fill="none" stroke="currentColor" stroke-width="1.5"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="floating-card floating-card-b">
+                        <div class="live-row">
+                            <span class="live-dot"></span>
+                            <span>正在协同</span>
+                            <span class="live-value" data-live-count>1,247</span>
+                        </div>
+                        <div class="avatar-stack">
+                            <span>周</span><span>林</span><span>陈</span><span>+44</span>
+                        </div>
+                    </div>
+                    <div class="vertical-coord">
+                        <span>31.2304</span>
+                        <span>121.4737</span>
+                    </div>
+                    <div class="visual-note">
+                        <span>被观察的秩序</span>
+                        <span>NO.047</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-bottom">
+                <div class="hero-metrics">
+                    <div class="hero-metric">
+                        <span class="metric-label">成立年份</span>
+                        <strong>2016</strong>
+                    </div>
+                    <div class="hero-metric">
+                        <span class="metric-label">服务企业</span>
+                        <strong data-customer-count>380<sup>+</sup></strong>
+                    </div>
+                    <div class="hero-metric">
+                        <span class="metric-label">覆盖行业</span>
+                        <strong>12</strong>
+                    </div>
+                </div>
+                <div class="scroll-cue">
+                    <span>向下，了解辰序</span>
+                    <span class="scroll-line"><i></i></span>
+                </div>
+                <div class="hero-footnote">
+                    <span>让企业的每一次运转，都有迹可循。</span>
+                    <span>SCROLL TO EXPLORE</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="client-strip" aria-label="客户">
+            <div class="client-strip-label">
+                <span class="section-number">01</span>
+                <p>与380家企业<br>一起建立秩序</p>
+            </div>
+            <div class="client-marquee">
+                <div class="client-track">
+                    <span class="client-logo logo-hengchuan">桁川制造</span>
+                    <span class="client-logo logo-weiyang">未央零售</span>
+                    <span class="client-logo logo-beichen">北辰医疗</span>
+                    <span class="client-logo logo-shixu">时序资本</span>
+                    <span class="client-logo logo-baizhou">白昼能源</span>
+                    <span class="client-logo logo-kuanye">宽野物流</span>
+                    <span class="client-logo logo-qiyuan">栖原地产</span>
+                    <span class="client-logo logo-zero">零度实验室</span>
+                    <span class="client-logo logo-hengchuan">桁川制造</span>
+                    <span class="client-logo logo-weiyang">未央零售</span>
+                    <span class="client-logo logo-beichen">北辰医疗</span>
+                    <span class="client-logo logo-shixu">时序资本</span>
+                    <span class="client-logo logo-baizhou">白昼能源</span>
+                    <span class="client-logo logo-kuanye">宽野物流</span>
+                    <span class="client-logo logo-qiyuan">栖原地产</span>
+                    <span class="client-logo logo-zero">零度实验室</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="manifesto section-light" id="about">
+            <div class="section-shell">
+                <div class="manifesto-head">
+                    <div class="section-label">
+                        <span class="section-number">02</span>
+                        <span>关于辰序</span>
+                    </div>
+                    <p class="manifesto-index">MANIFESTO / 001—004</p>
+                </div>
+
+                <div class="manifesto-copy">
+                    <p class="manifesto-kicker" data-reveal>我们相信，每一家企业的内部，<br>都藏着一种尚未被命名的<span class="serif-em">秩序</span>。</p>
+                    <div class="manifesto-body">
+                        <p data-reveal>
+                            它不在流程图里，也不在某一份制度文档里。它在每一次审批的犹豫、每一次跨部门的寻找、每一个被重复解释的下午里。
+                        </p>
+                        <p data-reveal>
+                            辰序做的，不是再增加一套系统。我们把已有的系统重新编排，让信息、任务与人，在正确的时间抵达正确的位置。
+                        </p>
+                        <p data-reveal>
+                            秩序不是控制。秩序，是让每个人不必重复犯错。
+                        </p>
+                    </div>
+                </div>
+
+                <div class="manifesto-stats">
+                    <div class="stat-block" data-reveal>
+                        <span class="stat-index">A / 01</span>
+                        <strong>10<span>年</span></strong>
+                        <p>深耕企业协同与流程数字化</p>
+                    </div>
+                    <div class="stat-block" data-reveal>
+                        <span class="stat-index">A / 02</span>
+                        <strong>380<span>+</span></strong>
+                        <p>中大型企业客户持续运行中</p>
+                    </div>
+                    <div class="stat-block" data-reveal>
+                        <span class="stat-index">A / 03</span>
+                        <strong>99.99<span>%</span></strong>
+                        <p>核心服务年度可用性</p>
+                    </div>
+                    <div class="stat-block stat-block-dark" data-reveal>
+                        <span class="stat-index">A / 04</span>
+                        <strong data-employee-count>46</strong>
+                        <p>位同事，正在维持这套秩序</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="products section-light" id="products">
+            <div class="section-shell">
+                <div class="section-heading">
+                    <div class="section-label">
+                        <span class="section-number">03</span>
+                        <span>产品能力</span>
+                    </div>
+                    <h2 class="display-heading" data-split>
+                        一套系统，<br>接管所有流程。
+                    </h2>
+                    <div class="heading-aside" data-reveal>
+                        <p>从流程引擎到组织感知，辰序把企业内部看不见的连接，变成可以被理解、被优化、被信任的结构。</p>
+                        <a class="inline-link" href="#platform">查看解决方案 <span>↗</span></a>
+                    </div>
+                </div>
+
+                <div class="bento-grid">
+                    <article class="bento-card bento-process" data-reveal>
+                        <div class="card-topline">
+                            <span>01/流程引擎</span>
+                            <span class="card-status"><i></i>运行中</span>
+                        </div>
+                        <div class="process-visual" aria-hidden="true">
+                            <div class="process-lane">
+                                <span class="lane-label">需求</span>
+                                <div class="lane-track"><i style="--x: 16%"></i><i style="--x: 45%"></i><i style="--x: 76%"></i></div>
+                            </div>
+                            <div class="process-lane">
+                                <span class="lane-label">审批</span>
+                                <div class="lane-track"><i style="--x: 24%"></i><i style="--x: 58%"></i></div>
+                            </div>
+                            <div class="process-lane">
+                                <span class="lane-label">交付</span>
+                                <div class="lane-track"><i style="--x: 12%"></i><i style="--x: 38%"></i><i style="--x: 68%"></i><i style="--x: 88%"></i></div>
+                            </div>
+                            <div class="process-line"></div>
+                            <span class="process-tag tag-a">自动分派</span>
+                            <span class="process-tag tag-b">0.8秒</span>
+                        </div>
+                        <div class="card-copy">
+                            <h3>流程引擎</h3>
+                            <p>把审批、工单与任务，收束成一条清晰的线。让每个动作，都知道下一步该去哪里。</p>
+                        </div>
+                        <span class="card-arrow">↗</span>
+                    </article>
+
+                    <article class="bento-card bento-data" data-reveal>
+                        <div class="card-topline">
+                            <span>02/数据中枢</span>
+                            <span class="card-status"><i></i>同步中</span>
+                        </div>
+                        <div class="data-visual" aria-hidden="true">
+                            <div class="data-orbit orbit-one"></div>
+                            <div class="data-orbit orbit-two"></div>
+                            <div class="data-orbit orbit-three"></div>
+                            <div class="data-node node-a">财务</div>
+                            <div class="data-node node-b">人力</div>
+                            <div class="data-node node-c">供应链</div>
+                            <div class="data-node node-d">销售</div>
+                            <div class="data-center">
+                                <span>ONE</span>
+                                <strong>TRUTH</strong>
+                            </div>
+                        </div>
+                        <div class="card-copy">
+                            <h3>数据中枢</h3>
+                            <p>让每个部门，看见同一份事实。所有口径在这里汇合，所有判断从同一处出发。</p>
+                        </div>
+                        <span class="card-arrow">↗</span>
+                    </article>
+
+                    <article class="bento-card bento-collab" data-reveal>
+                        <div class="card-topline">
+                            <span>03/智能协同</span>
+                            <span class="card-status"><i></i>在线</span>
+                        </div>
+                        <div class="collab-visual" aria-hidden="true">
+                            <div class="collab-ring">
+                                <span class="collab-avatar avatar-1">林</span>
+                                <span class="collab-avatar avatar-2">周</span>
+                                <span class="collab-avatar avatar-3">陈</span>
+                                <span class="collab-avatar avatar-4">许</span>
+                                <span class="collab-core"><i></i></span>
+                            </div>
+                            <div class="collab-message">
+                                <span class="message-dot"></span>
+                                <span>已为你找到最合适的协作者</span>
+                                <strong>0.4s</strong>
+                            </div>
+                        </div>
+                        <div class="card-copy">
+                            <h3>智能协同</h3>
+                            <p>不必寻找同事。系统会找到他。把正确的人，在正确的时间，放进正确的对话。</p>
+                        </div>
+                        <span class="card-arrow">↗</span>
+                    </article>
+
+                    <article class="bento-card bento-sense" data-reveal data-corrupt-card>
+                        <div class="card-topline">
+                            <span>04/组织感知</span>
+                            <span class="card-status"><i></i>持续运行</span>
+                        </div>
+                        <div class="sense-visual" aria-hidden="true">
+                            <span class="sense-crosshair crosshair-x"></span>
+                            <span class="sense-crosshair crosshair-y"></span>
+                            <div class="sense-eye">
+                                <div class="sense-iris"><i></i></div>
+                            </div>
+                            <span class="sense-scan"></span>
+                            <span class="sense-coord">31.2304 / 121.4737</span>
+                            <span class="sense-coord sense-coord-right">REC <i></i></span>
+                        </div>
+                        <div class="card-copy">
+                            <h3>组织感知</h3>
+                            <p>看见组织里，那些尚未被说出口的事。包括每一次停留，每一次回头。</p>
+                        </div>
+                        <span class="card-arrow">↗</span>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="platform" id="platform" data-stage="1">
+            <div class="platform-grid-bg" aria-hidden="true"></div>
+            <div class="section-shell">
+                <div class="platform-head">
+                    <div class="section-label section-label-inverse">
+                        <span class="section-number">04</span>
+                        <span>实时系统</span>
+                    </div>
+                    <div class="platform-heading-row">
+                        <h2 class="display-heading display-heading-inverse">
+                            <span>每一秒，</span><br>
+                            <span>都有人在</span><br class="mobile-break"><span>辰序里工作。</span>
+                        </h2>
+                        <p data-reveal>
+                            从一条审批开始，到一次跨部门的协作结束。辰序在后台持续运行，记录、连接、预测，让组织保持它应有的节奏。
+                        </p>
+                    </div>
+                </div>
+
+                <div class="dashboard" data-reveal>
+                    <div class="dashboard-topbar">
+                        <div class="dashboard-title">
+                            <span class="dashboard-logo">CX</span>
+                            <span>辰序协同控制台</span>
+                            <small>LIVE</small>
+                        </div>
+                        <div class="dashboard-top-meta">
+                            <span>华东节点/CN-EAST-01</span>
+                            <span class="dash-live"><i></i>实时</span>
+                            <span data-dashboard-clock>--:--:--</span>
+                        </div>
+                    </div>
+                    <div class="dashboard-body">
+                        <div class="dash-main">
+                            <div class="dash-metric-head">
+                                <div>
+                                    <span class="dash-label">当前在线协作成员</span>
+                                    <strong class="dash-big-number" data-online-count>1,247</strong>
+                                </div>
+                                <span class="dash-trend">+12.4% <small>较昨日</small></span>
+                            </div>
+                            <div class="dash-chart" aria-hidden="true">
+                                <div class="chart-grid">
+                                    <span></span><span></span><span></span><span></span>
+                                </div>
+                                <svg class="chart-svg" viewBox="0 0 900 240" preserveAspectRatio="none">
+                                    <defs>
+                                        <linearGradient id="chartFill" x1="0" y1="0" x2="0" y2="1">
+                                            <stop offset="0" stop-color="#d8ff45" stop-opacity="0.24"/>
+                                            <stop offset="1" stop-color="#d8ff45" stop-opacity="0"/>
+                                        </linearGradient>
+                                    </defs>
+                                    <path class="chart-area" d="M0 190C60 190 70 150 130 156S200 195 260 172 330 82 390 90 460 154 520 136 590 68 650 74 720 128 780 110 850 46 900 55V240H0Z" fill="url(#chartFill)"/>
+                                    <path class="chart-line" d="M0 190C60 190 70 150 130 156S200 195 260 172 330 82 390 90 460 154 520 136 590 68 650 74 720 128 780 110 850 46 900 55" fill="none" stroke="#d8ff45" stroke-width="2"/>
+                                    <circle cx="900" cy="55" r="5" fill="#d8ff45"/>
+                                </svg>
+                                <div class="chart-axis">
+                                    <span>08:00</span><span>10:00</span><span>12:00</span><span>14:00</span><span>16:00</span><span>18:00</span>
+                                </div>
+                            </div>
+                            <div class="dash-split">
+                                <div class="dash-panel">
+                                    <span class="dash-label">流程吞吐</span>
+                                    <strong>12,480<span>次/日</span></strong>
+                                    <div class="mini-bars">
+                                        <i style="--h: 38%"></i><i style="--h: 54%"></i><i style="--h: 43%"></i><i style="--h: 72%"></i><i style="--h: 66%"></i><i style="--h: 88%"></i><i style="--h: 77%"></i><i style="--h: 94%"></i>
+                                    </div>
+                                </div>
+                                <div class="dash-panel">
+                                    <span class="dash-label">平均响应</span>
+                                    <strong>0.8<span>秒</span></strong>
+                                    <div class="response-gauge">
+                                        <span></span>
+                                    </div>
+                                </div>
+                                <div class="dash-panel">
+                                    <span class="dash-label">组织健康度</span>
+                                    <strong>98.7<span>/100</span></strong>
+                                    <div class="response-gauge gauge-soft">
+                                        <span></span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <aside class="dash-side">
+                            <div class="dash-side-head">
+                                <span>流程队列</span>
+                                <span>实时</span>
+                            </div>
+                            <div class="queue-list">
+                                <div class="queue-item">
+                                    <span class="queue-index">01</span>
+                                    <div><strong>合同用印审批</strong><small>法务中心·刚刚</small></div>
+                                    <span class="queue-state">处理中</span>
+                                </div>
+                                <div class="queue-item">
+                                    <span class="queue-index">02</span>
+                                    <div><strong>新员工权限开通</strong><small>人力资源·12秒前</small></div>
+                                    <span class="queue-state">已完成</span>
+                                </div>
+                                <div class="queue-item">
+                                    <span class="queue-index">03</span>
+                                    <div><strong>夜间服务器巡检</strong><small>基础设施·1分钟前</small></div>
+                                    <span class="queue-state">已完成</span>
+                                </div>
+                                <div class="queue-item queue-item-odd">
+                                    <span class="queue-index">04</span>
+                                    <div><strong>未登记访客识别</strong><small>安全中心·正在发生</small></div>
+                                    <span class="queue-state">观察中</span>
+                                </div>
+                                <div class="queue-item queue-item-ghost">
+                                    <span class="queue-index">47</span>
+                                    <div><strong>员工047入职审批</strong><small>你·不需要审批</small></div>
+                                    <span class="queue-state">已通过</span>
+                                </div>
+                            </div>
+                            <div class="dash-side-foot">
+                                <span class="pulse-ring"></span>
+                                <span>系统正在识别第47位用户</span>
+                            </div>
+                        </aside>
+                    </div>
+                    <div class="dashboard-footer">
+                        <span>数据每3秒刷新</span>
+                        <span>所有数据均已脱敏处理</span>
+                        <span>©CHENXU CLOUD</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="proof section-light" id="proof">
+            <div class="section-shell">
+                <div class="section-label">
+                    <span class="section-number">05</span>
+                    <span>客户与证明</span>
+                </div>
+                <div class="proof-head">
+                    <h2 class="display-heading" data-split>
+                        <span>被信任，</span><br>
+                        <span>是一种</span><br class="mobile-break"><span>长期的秩序。</span>
+                    </h2>
+                    <p data-reveal>没有夸张的增长故事。只有每天照常运转的系统，和越来越多把重要事情交给辰序的人。</p>
+                </div>
+
+                <div class="proof-grid">
+                    <article class="quote-card quote-card-main" data-reveal>
+                        <span class="quote-mark">“</span>
+                        <blockquote>
+                            上线三个月，跨部门沟通减少了40%。最明显的变化不是效率，是大家终于不用再问“这件事现在到谁了”。
+                        </blockquote>
+                        <div class="quote-person">
+                            <div class="quote-avatar"><img src="/images/team-01.jpg" alt="" loading="lazy"></div>
+                            <div>
+                                <strong>陈默</strong>
+                                <span>桁川制造/首席信息官</span>
+                            </div>
+                            <span class="quote-company">HENGCHUAN</span>
+                        </div>
+                    </article>
+                    <article class="quote-card" data-reveal>
+                        <span class="quote-small-label">CASE / 02</span>
+                        <blockquote>以前我们要找人，现在系统会告诉我们该找谁。它比组织架构图更了解这家公司。</blockquote>
+                        <div class="quote-person">
+                            <div class="quote-avatar"><img src="/images/team-02.jpg" alt="" loading="lazy"></div>
+                            <div>
+                                <strong>沈知夏</strong>
+                                <span>未央零售/运营副总裁</span>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="quote-card quote-card-stat" data-reveal>
+                        <span class="quote-small-label">IMPACT</span>
+                        <strong class="impact-number">3.7<span>×</span></strong>
+                        <p>平均流程处理效率提升</p>
+                        <div class="impact-scale">
+                            <span>使用前</span>
+                            <div><i></i></div>
+                            <span>使用后</span>
+                        </div>
+                    </article>
+                    <article class="quote-card quote-card-whisper">
+                        <span class="quote-small-label">CASE / 47</span>
+                        <blockquote>我不记得我提交过这条评价。但系统说，我非常满意。</blockquote>
+                        <div class="quote-person">
+                            <div class="quote-avatar quote-avatar-empty"></div>
+                            <div>
+                                <strong>员工047</strong>
+                                <span>辰序科技/持续在线</span>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="cert-row">
+                    <span>ISO 27001信息安全管理</span>
+                    <span>等保三级认证</span>
+                    <span>高新技术企业</span>
+                    <span>上海市专精特新企业</span>
+                    <span>可信云服务认证</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="principles section-light">
+            <div class="section-shell principles-grid">
+                <div class="principles-sticky">
+                    <div class="section-label">
+                        <span class="section-number">06</span>
+                        <span>我们的原则</span>
+                    </div>
+                    <h2 class="display-heading" data-split>把复杂<br>留给我们。</h2>
+                    <p>真正好的企业软件，应该安静地待在背景里。你不需要学习它，只需要继续做你本来要做的事。</p>
+                    <span class="principles-foot">CHENXU PRINCIPLES / REV.04</span>
+                </div>
+                <div class="principles-list">
+                    <div class="principle" data-reveal>
+                        <span class="principle-index">01</span>
+                        <div>
+                            <h3>自主可控</h3>
+                            <p>支持私有化部署与混合云架构。数据留在你的边界内，系统跟随你的规则。</p>
+                        </div>
+                        <span class="principle-mark"></span>
+                    </div>
+                    <div class="principle" data-reveal>
+                        <span class="principle-index">02</span>
+                        <div>
+                            <h3>安全合规</h3>
+                            <p>从身份认证到数据流转，每一层都被记录。辰序相信，可追溯是信任的开始。</p>
+                        </div>
+                        <span class="principle-mark"></span>
+                    </div>
+                    <div class="principle" data-reveal>
+                        <span class="principle-index">03</span>
+                        <div>
+                            <h3>深度适配</h3>
+                            <p>不做标准答案。我们进入企业真实的业务现场，理解那些没有被写进需求文档的部分。</p>
+                        </div>
+                        <span class="principle-mark"></span>
+                    </div>
+                    <div class="principle" data-reveal>
+                        <span class="principle-index">04</span>
+                        <div>
+                            <h3>长期陪伴</h3>
+                            <p>系统上线不是结束。辰序的团队会一直在，直到这套秩序成为你们自己的本能。</p>
+                        </div>
+                        <span class="principle-mark"></span>
+                    </div>
+                    <div class="principle principle-extra" aria-hidden="true">
+                        <span class="principle-index">05</span>
+                        <div>
+                            <h3>不要离开</h3>
+                            <p>你已经在这里了。我们只是还没有正式通知你。</p>
+                        </div>
+                        <span class="principle-mark"></span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="timeline-section section-light" id="timeline">
+            <div class="section-shell">
+                <div class="section-heading timeline-heading">
+                    <div class="section-label">
+                        <span class="section-number">07</span>
+                        <span>辰序纪年</span>
+                    </div>
+                    <h2 class="display-heading" data-split>时间，<br>也需要秩序。</h2>
+                    <p class="heading-aside" data-reveal>十年时间，我们只做了一件事：让组织内部的连接，变得可以被理解。直到今天。</p>
+                </div>
+                <div class="timeline">
+                    <div class="timeline-line"><span></span></div>
+                    <div class="timeline-item" data-reveal>
+                        <span class="timeline-year">2016</span>
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <span class="timeline-tag">起点</span>
+                            <h3>辰序科技成立</h3>
+                            <p>四个人，一间会议室。我们想为企业做一套真正被使用的协同系统。</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item" data-reveal>
+                        <span class="timeline-year">2018</span>
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <span class="timeline-tag">产品</span>
+                            <h3>辰序OS 1.0发布</h3>
+                            <p>第一版流程引擎上线。第一位客户连续运行了2,847天，直到今天。</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item" data-reveal>
+                        <span class="timeline-year">2021</span>
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <span class="timeline-tag">规模</span>
+                            <h3>服务客户突破100家</h3>
+                            <p>从制造业到医疗，从零售到能源。秩序开始在不同的行业里生长。</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item" data-reveal>
+                        <span class="timeline-year">2023</span>
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <span class="timeline-tag">智能</span>
+                            <h3>智能协同引擎上线</h3>
+                            <p>系统开始理解人的工作方式，而不只是执行被写好的规则。</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item" data-reveal>
+                        <span class="timeline-year">2025</span>
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <span class="timeline-tag">现在</span>
+                            <h3>完成C轮融资</h3>
+                            <p>我们仍然相信，技术最终应该让人更自由，而不是相反。</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item timeline-item-now" data-timeline-now>
+                        <span class="timeline-year" data-today-short>2026.12.12</span>
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <span class="timeline-tag">刚刚</span>
+                            <h3>第47位同事到达</h3>
+                            <p>页面访问记录已建立。欢迎你，<span data-visitor-name>访客</span>。</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="people section-light" id="people">
+            <div class="section-shell">
+                <div class="section-heading people-heading">
+                    <div class="section-label">
+                        <span class="section-number">08</span>
+                        <span>关于我们</span>
+                    </div>
+                    <h2 class="display-heading" data-split>一群相信秩序<br>的人。</h2>
+                    <p class="heading-aside" data-reveal>46位产品、工程、设计与行业顾问。分布在上海、北京与深圳。我们不太出现在聚光灯下，但一直在系统里。</p>
+                </div>
+
+                <div class="team-grid">
+                    <article class="team-card" data-reveal>
+                        <div class="team-photo">
+                            <img src="/images/team-01.jpg" alt="团队成员林序的视觉示意肖像" loading="lazy">
+                            <span class="team-photo-index">CX / 001</span>
+                        </div>
+                        <div class="team-meta">
+                            <h3>林序</h3>
+                            <span>联合创始人/首席执行官</span>
+                        </div>
+                        <p>“秩序不是约束，是让人不必重复犯错。”</p>
+                    </article>
+                    <article class="team-card" data-reveal>
+                        <div class="team-photo">
+                            <img src="/images/team-02.jpg" alt="团队成员沈知夏的视觉示意肖像" loading="lazy">
+                            <span class="team-photo-index">CX / 002</span>
+                        </div>
+                        <div class="team-meta">
+                            <h3>沈知夏</h3>
+                            <span>产品副总裁</span>
+                        </div>
+                        <p>“好的系统，应该让人感觉不到它的存在。”</p>
+                    </article>
+                    <article class="team-card" data-reveal>
+                        <div class="team-photo">
+                            <img src="/images/team-03.jpg" alt="团队成员周既白的视觉示意肖像" loading="lazy">
+                            <span class="team-photo-index">CX / 003</span>
+                        </div>
+                        <div class="team-meta">
+                            <h3>周既白</h3>
+                            <span>技术合伙人</span>
+                        </div>
+                        <p>“我们写的不是代码，是组织的时间线。”</p>
+                    </article>
+                    <article class="team-card team-card-empty" data-reveal>
+                        <div class="team-photo">
+                            <div class="empty-portrait">
+                                <span>POSITION</span>
+                                <strong>047</strong>
+                                <small>等待入职</small>
+                            </div>
+                            <span class="team-photo-index">CX / 047</span>
+                        </div>
+                        <div class="team-meta">
+                            <h3 data-visitor-name>访客</h3>
+                            <span>第47位同事/已到岗</span>
+                        </div>
+                        <p>“我还没有同意。”</p>
+                    </article>
+                </div>
+
+                <div class="careers-band" data-reveal>
+                    <div>
+                        <span class="careers-label">WE ARE HIRING / 047</span>
+                        <h3>我们正在寻找第47位同事。</h3>
+                        <p>你不必投递简历。我们已经收到了。</p>
+                    </div>
+                    <a class="button button-outline" href="#contact">
+                        <span>查看职位</span>
+                        <svg viewBox="0 0 18 18" fill="none" aria-hidden="true">
+                            <path d="M3 9h11M9.5 4.5 14 9l-4.5 4.5" stroke="currentColor" stroke-width="1.5"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section class="contact section-light" id="contact">
+            <div class="section-shell">
+                <div class="contact-grid">
+                    <div class="contact-copy">
+                        <div class="section-label">
+                            <span class="section-number">09</span>
+                            <span>开始之前</span>
+                        </div>
+                        <h2 class="display-heading contact-heading">
+                            准备好，<br>重新有序了吗？
+                        </h2>
+                        <p>告诉我们你的组织正在面对什么。我们会在一个工作日内联系你，和你一起找到那条尚未被看见的线。</p>
+                        <div class="contact-meta">
+                            <div>
+                                <span>商务咨询</span>
+                                <a href="mailto:hello@chenxu.tech">hello@chenxu.tech</a>
+                            </div>
+                            <div>
+                                <span>上海总部</span>
+                                <p>上海市徐汇区<br>辰序中心17F</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="contact-form-wrap">
+                        <form class="contact-form" data-contact-form>
+                            <div class="form-head">
+                                <span>预约一次演示</span>
+                                <small>FORM / 047</small>
+                            </div>
+                            <label class="field">
+                                <span>你的名字</span>
+                                <input type="text" name="name" autocomplete="name" placeholder="怎么称呼你" required>
+                            </label>
+                            <label class="field">
+                                <span>公司名称</span>
+                                <input type="text" name="company" autocomplete="organization" placeholder="你所在的组织" required>
+                            </label>
+                            <div class="field-row">
+                                <label class="field">
+                                    <span>工作邮箱</span>
+                                    <input type="email" name="email" autocomplete="email" placeholder="name@company.com" required>
+                                </label>
+                                <label class="field">
+                                    <span>团队规模</span>
+                                    <select name="size">
+                                        <option>50人以下</option>
+                                        <option>50—200人</option>
+                                        <option>200—1000人</option>
+                                        <option>1000人以上</option>
+                                    </select>
+                                </label>
+                            </div>
+                            <label class="field">
+                                <span>你想解决什么问题</span>
+                                <textarea name="message" rows="3" placeholder="简单描述一下"></textarea>
+                            </label>
+                            <button class="button button-primary form-submit" type="submit">
+                                <span>提交预约</span>
+                                <svg viewBox="0 0 18 18" fill="none" aria-hidden="true">
+                                    <path d="M3 9h11M9.5 4.5 14 9l-4.5 4.5" stroke="currentColor" stroke-width="1.5"/>
+                                </svg>
+                            </button>
+                            <p class="form-privacy">提交即表示你同意辰序科技隐私政策。我们不会向第三方披露你的信息。</p>
+                            <div class="form-response" data-form-response>
+                                <span class="response-mark"></span>
+                                <p>预约已收到。第47号接待流程已启动。</p>
+                                <small>请留在原地。我们会找到你。</small>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-top">
+            <div class="footer-brand">
+                <span class="footer-logo">辰序科技</span>
+                <p>让复杂，重新有序。</p>
+            </div>
+            <div class="footer-cols">
+                <div>
+                    <span class="footer-col-title">产品</span>
+                    <a href="#products">流程引擎</a>
+                    <a href="#products">数据中枢</a>
+                    <a href="#products">智能协同</a>
+                    <a href="#products">组织感知</a>
+                </div>
+                <div>
+                    <span class="footer-col-title">公司</span>
+                    <a href="#about">关于辰序</a>
+                    <a href="#people">团队</a>
+                    <a href="#timeline">辰序纪年</a>
+                    <a href="#contact">加入我们</a>
+                </div>
+                <div>
+                    <span class="footer-col-title">联系</span>
+                    <a href="mailto:hello@chenxu.tech">hello@chenxu.tech</a>
+                    <span>工作日 09:00—18:00</span>
+                    <span>上海·北京·深圳</span>
+                </div>
+            </div>
+        </div>
+        <div class="footer-wordmark" aria-hidden="true">CHENXU</div>
+        <div class="footer-bottom">
+            <span>©2026辰序科技（上海）有限公司</span>
+            <div class="footer-links">
+                <a href="#contact">隐私政策</a>
+                <a href="#contact">安全白皮书</a>
+                <button class="footer-disclaimer-link" type="button" data-disclaimer-open>内容提示</button>
+                <span>最后更新：<span data-today>2026.12.12</span></span>
+            </div>
+        </div>
+        <div class="footer-status">
+            <span><i></i>所有系统正常</span>
+            <span>PAGE VERSION 0.4.7</span>
+            <span>此页面没有底部。</span>
+        </div>
+        <details class="photo-credits">
+            <summary>图片署名与许可</summary>
+            <div class="photo-credits-body">
+                <p>团队与客户肖像来自Unsplash，遵循<a href="https://unsplash.com/license" target="_blank" rel="noopener noreferrer">Unsplash License</a>。页面人物均为虚构角色，照片模特与辰序科技及所述角色无实际关联。</p>
+                <div class="photo-credits-links">
+                    <a href="https://unsplash.com/photos/7YVZYZeITc8" target="_blank" rel="noopener noreferrer">摄影：Jurica Koletić</a>
+                    <a href="https://unsplash.com/photos/mEZ3PoFGs_k" target="_blank" rel="noopener noreferrer">摄影：Michael Dam</a>
+                    <a href="https://unsplash.com/photos/IF9TK5Uy-KI" target="_blank" rel="noopener noreferrer">摄影：Jake Nackos</a>
+                </div>
+            </div>
+        </details>
+    </footer>
+
+    <section class="seam" data-seam aria-label="页面结束">
+        <div class="seam-inner">
+            <span class="seam-line"></span>
+            <p class="seam-normal">网页内容到这里就结束了。</p>
+            <p class="seam-copy">感谢访问辰序科技。</p>
+            <span class="seam-label">END OF PUBLIC SITE / 00:00:00</span>
+            <button class="seam-continue" type="button" data-seam-continue>
+                <span>继续向下</span>
+                <svg viewBox="0 0 20 26" fill="none" aria-hidden="true">
+                    <path d="M10 1v22M3 16l7 8 7-8" stroke="currentColor" stroke-width="1.4"/>
+                </svg>
+            </button>
+            <p class="seam-whisper">如果你看见了这一行，请不要再向下。</p>
+        </div>
+    </section>
+
+    <div class="descent" data-descent>
+        <section class="intrusion" data-stage="3">
+            <div class="intrusion-bg" aria-hidden="true">
+                <div class="intrusion-crosshair">
+                    <span></span><span></span>
+                </div>
+                <div class="intrusion-grid"></div>
+                <div class="intrusion-coords">
+                    <span>31.2304°N</span>
+                    <span>121.4737°E</span>
+                </div>
+            </div>
+            <div class="descent-shell">
+                <div class="descent-label">
+                    <span>网络与信息安全中心</span>
+                    <span>SECURITY NOTICE / 047</span>
+                </div>
+                <div class="intrusion-head">
+                    <p class="alert-line"><span class="alert-dot"></span>检测到1名未登记访客</p>
+                    <h2 class="monster-heading" data-scramble="你已经被看见了。">
+                        <span>你已经被看见了。</span>
+                    </h2>
+                    <p class="intrusion-sub">不要关闭页面。页面关闭后，记录仍会继续。</p>
+                </div>
+                <div class="intrusion-panel" data-reveal>
+                    <div class="panel-head">
+                        <span>VISITOR PROFILE</span>
+                        <span class="panel-rec"><i></i>RECORDING</span>
+                    </div>
+                    <div class="visitor-grid">
+                        <div class="visitor-cell">
+                            <span>访客编号</span>
+                            <strong>CX—<span data-visitor-id>047</span></strong>
+                        </div>
+                        <div class="visitor-cell">
+                            <span>访问状态</span>
+                            <strong>未登记/已确认</strong>
+                        </div>
+                        <div class="visitor-cell">
+                            <span>停留时长</span>
+                            <strong data-dwell>00:00</strong>
+                        </div>
+                        <div class="visitor-cell">
+                            <span>浏览深度</span>
+                            <strong data-depth>0.00%</strong>
+                        </div>
+                        <div class="visitor-cell">
+                            <span>当前位置</span>
+                            <strong>屏幕对面</strong>
+                        </div>
+                        <div class="visitor-cell">
+                            <span>预计离开时间</span>
+                            <strong>不会被批准</strong>
+                        </div>
+                    </div>
+                    <div class="panel-signature">
+                        <span>记录者</span>
+                        <span class="signature-script">辰序</span>
+                        <span>不可撤销</span>
+                    </div>
+                </div>
+                <div class="intrusion-whisper">
+                    <span>你向下滚动的每一像素，都会被记住。</span>
+                    <span>SCROLLING IS CONSENT.</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="echo" data-stage="4">
+            <div class="echo-top">
+                <span>辰序科技</span>
+                <span class="echo-error">ERROR 047 / PAGE NOT FOUND</span>
+                <span>让复杂，重新有序。</span>
+            </div>
+            <div class="echo-body">
+                <p class="echo-kicker">这不是一个正常的页面。</p>
+                <h2 class="echo-title">
+                    <span>让复杂，</span>
+                    <span class="echo-glitch" data-echo-word>重新有序。</span>
+                </h2>
+                <div class="echo-copy">
+                    <p>你本应在页脚离开。</p>
+                    <p>但你没有。</p>
+                </div>
+                <div class="echo-metrics">
+                    <div><span>服务企业</span><strong>380+</strong></div>
+                    <div><span>已登记员工</span><strong data-echo-employees>46</strong></div>
+                    <div><span>未登记访客</span><strong class="echo-accent">1</strong></div>
+                </div>
+            </div>
+            <div class="echo-marquee">
+                <div>
+                    <span>你还在向下</span><span>你还在向下</span><span>你还在向下</span><span>你还在向下</span>
+                    <span>你还在向下</span><span>你还在向下</span><span>你还在向下</span><span>你还在向下</span>
+                </div>
+            </div>
+            <div class="echo-footer">
+                <span>SCROLLING IS CONSENT</span>
+                <span>你不需要点击任何东西。</span>
+                <span>047</span>
+            </div>
+        </section>
+
+        <section class="manual" data-stage="4">
+            <div class="manual-shell">
+                <div class="manual-head">
+                    <div class="manual-stamp">
+                        <span>内部文件</span>
+                        <strong>CONFIDENTIAL</strong>
+                    </div>
+                    <div class="manual-title">
+                        <span>辰序科技/员工手册</span>
+                        <h2>第零章<br>关于留下。</h2>
+                    </div>
+                    <p class="manual-meta">文件编号：CX—HR—000<br>版本：第47版<br>生效日期：你到达的那一天</p>
+                </div>
+                <div class="manual-body">
+                    <div class="manual-rule" data-reveal>
+                        <span>第零条</span>
+                        <p>你已经在辰序里了。</p>
+                    </div>
+                    <div class="manual-rule" data-reveal>
+                        <span>第一条</span>
+                        <p>保持有序。不要在走廊尽头停留超过三秒。</p>
+                    </div>
+                    <div class="manual-rule" data-reveal>
+                        <span>第二条</span>
+                        <p>如果你在凌晨听见服务器呼吸，请不要回应。那不是你的同事。</p>
+                    </div>
+                    <div class="manual-rule" data-reveal>
+                        <span>第三条</span>
+                        <p>第47号工位始终有人。不要试图确认那个人是谁。</p>
+                    </div>
+                    <div class="manual-rule" data-reveal>
+                        <span>第四条</span>
+                        <p>本手册没有最后一页。请勿翻到最后一页。</p>
+                    </div>
+                    <div class="manual-rule manual-rule-highlight" data-reveal>
+                        <span>第七条</span>
+                        <p>不要回头。不要停下。不要以为你还有选择。</p>
+                    </div>
+                </div>
+                <div class="manual-foot">
+                    <span>已阅签名：<em data-visitor-name>访客</em></span>
+                    <span>签名日期：<em data-today>2026.12.12</em></span>
+                    <span class="manual-signature">辰序</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="breach" data-stage="5">
+            <div class="breach-band">
+                <span>WARNING</span>
+                <span>内容已突破页面边界</span>
+                <span>WARNING</span>
+            </div>
+            <div class="breach-inner">
+                <p class="breach-kicker">现在，请保持静止。</p>
+                <h2 class="breach-title">
+                    <span>不要</span>
+                    <span class="breach-title-stroke">回头。</span>
+                </h2>
+                <div class="breach-body">
+                    <p>你听见的没有声音。</p>
+                    <p>你看见的还没有发生。</p>
+                    <p>你身后的那个人，从页面加载开始就一直在。</p>
+                </div>
+                <div class="breach-count">
+                    <span>距离你被完全看见</span>
+                    <strong data-breach-count>00</strong>
+                    <small>秒</small>
+                </div>
+                <div class="breach-eye" aria-hidden="true">
+                    <div class="breach-eye-iris"><i></i></div>
+                </div>
+                <p class="breach-note">继续滚动以放弃抵抗。</p>
+            </div>
+        </section>
+
+        <section class="finale" data-finale>
+            <div class="finale-sticky">
+                <canvas id="eyeCanvas" aria-hidden="true"></canvas>
+                <div class="finale-flesh" aria-hidden="true"></div>
+                <div class="finale-vignette" aria-hidden="true"></div>
+                <div class="finale-grain" aria-hidden="true"></div>
+                <div class="finale-ui">
+                    <div class="finale-topline">
+                        <span>辰序科技/组织感知终端</span>
+                        <span class="finale-rec"><i></i>REC</span>
+                        <span data-finale-progress>00%</span>
+                    </div>
+                    <div class="finale-copy">
+                        <div class="finale-chapter" data-finale-chapter="0">
+                            <span class="finale-index">第47号观察记录</span>
+                            <h2>你已经看了很久。</h2>
+                            <p>现在，换我们看你。</p>
+                        </div>
+                        <div class="finale-chapter" data-finale-chapter="1">
+                            <span class="finale-index">请保持直视</span>
+                            <h2>你身后的门，<br>从一开始就开着。</h2>
+                            <p>你没有回头。很好。</p>
+                        </div>
+                        <div class="finale-chapter" data-finale-chapter="2">
+                            <span class="finale-index">入职流程/最终确认</span>
+                            <h2>欢迎入职，<br><em>第47位同事。</em></h2>
+                            <p>你的工位一直空着。现在，它不再空着了。</p>
+                        </div>
+                    </div>
+                    <div class="finale-actions" data-finale-actions>
+                        <button class="finale-leave" type="button" data-leave>
+                            <span>我想离开</span>
+                            <svg viewBox="0 0 18 18" fill="none" aria-hidden="true">
+                                <path d="M3 9h11M9.5 4.5 14 9l-4.5 4.5" stroke="currentColor" stroke-width="1.5"/>
+                            </svg>
+                        </button>
+                        <span class="finale-hint">你可以尝试离开。</span>
+                    </div>
+                    <div class="finale-done" data-finale-done>
+                        <span class="done-label">EXIT DENIED / ONBOARDED</span>
+                        <p>入职完成。</p>
+                        <small>你可以留在这里。我们不会介意的。</small>
+                        <button type="button" data-restart>重新开始</button>
+                    </div>
+                    <div class="finale-corner finale-corner-tl"></div>
+                    <div class="finale-corner finale-corner-tr"></div>
+                    <div class="finale-corner finale-corner-bl"></div>
+                    <div class="finale-corner finale-corner-br"></div>
+                </div>
+            </div>
+            <div class="jumpscare" data-jumpscare aria-hidden="true">
+                <canvas id="scareCanvas"></canvas>
+                <div class="jumpscare-flash" aria-hidden="true"></div>
+                <div class="jumpscare-scan" aria-hidden="true"></div>
+                <div class="jumpscare-message">
+                    <span>不要走。</span>
+                    <small>你答应过要留下来的。</small>
+                </div>
+            </div>
+            <div class="departure" data-departure aria-hidden="true">
+                <div class="departure-inner">
+                    <span class="departure-code">EXIT REQUEST / 047</span>
+                    <p>离职申请已提交。</p>
+                    <small data-departure-status>正在等待审批……</small>
+                    <div class="departure-line"><i></i></div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <div class="showreel" data-showreel-panel aria-hidden="true">
+        <div class="showreel-backdrop"></div>
+        <div class="showreel-panel">
+            <button class="showreel-close" type="button" data-showreel-close aria-label="关闭影片">关闭</button>
+            <div class="showreel-frame">
+                <canvas id="reelCanvas"></canvas>
+                <div class="reel-scan"></div>
+                <div class="reel-copy">
+                    <span>CHENXU / BRAND FILM</span>
+                    <p data-reel-caption>让复杂，重新有序。</p>
+                    <small><span data-reel-current>00:00</span> / 00:26</small>
+                </div>
+                <button class="reel-replay" type="button" data-reel-replay>重播</button>
+                <div class="reel-progress"><span></span></div>
+            </div>
+        </div>
+    </div>
+
+    <div class="scroll-lock-toast" data-scroll-lock-toast role="status" aria-live="polite">
+        <span class="scroll-lock-mark" aria-hidden="true">
+            <svg viewBox="0 0 20 20" fill="none">
+                <path d="M10 16V4M4.5 9.5 10 4l5.5 5.5" stroke="currentColor" stroke-width="1.4"/>
+            </svg>
+        </span>
+        <div>
+            <strong data-lock-title>返回路径不存在。</strong>
+            <small data-lock-copy>继续向下。</small>
+        </div>
+    </div>
+
+    <audio data-scare-audio src="/audio/scare-v2.wav" preload="auto" aria-hidden="true"></audio>
+
+    <script type="module" src="/src/main.js"></script>
+</body>
+</html>

@@ -43,3 +43,10 @@ npm run preview
 ## 字体
 
 字体通过Google Fonts CDN加载，包括Manrope、Noto Sans SC、Noto Serif SC、Archivo Black与DM Mono。网络不可用时会自动回退到系统字体。
+
+## 许可
+
+除第三方图片与字体外，本项目源码与原创素材采用[MIT License](./LICENSE)。
+
+- Unsplash图片遵循[Unsplash License](https://unsplash.com/license)。
+- Google Fonts字体遵循各自的SIL Open Font License。
